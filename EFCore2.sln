@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EFCore2", "EFCore2\EFCore2.csproj", "{235956AB-2A1F-4141-8AD1-68158E50E01D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{235956AB-2A1F-4141-8AD1-68158E50E01D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{235956AB-2A1F-4141-8AD1-68158E50E01D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{235956AB-2A1F-4141-8AD1-68158E50E01D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{235956AB-2A1F-4141-8AD1-68158E50E01D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
